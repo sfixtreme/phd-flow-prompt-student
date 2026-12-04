@@ -1,0 +1,9 @@
+{
+  "name": "PHD Flow Prompt Studio Student Edition",
+  "short_name": "PHD Flow Student",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#091321",
+  "theme_color": "#0b1220",
+  "description": "Transform simple ideas into professional AI video prompts."
+}
